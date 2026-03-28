@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aduralere Esan: Nigerian Novelist & Non-Fiction Writer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ─── SEARCH OVERLAY ──────────────────────────────────── -->
+    <div id="search-overlay" role="dialog" aria-modal="true">
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search novels, stories, articles, genres..."
+          autocomplete="off"
+        />
+        <div class="search-results" id="search-results">
+          <div class="search-empty">
+            Start typing to search my published works and writing samples.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── MODAL ───────────────────────────────────────────── -->
+    <div id="modal-overlay" role="dialog" aria-modal="true">
+      <div class="modal" id="modal-box">
+        <button class="modal-close" onclick="closeModal()" aria-label="Close">
+          <img src="https://img.icons8.com/ios/50/multiply.png" alt="close" />
+        </button>
+        <nav class="modal-toc" id="modal-toc">
+          <div class="modal-toc-title">Contents</div>
+        </nav>
+        <div class="modal-content-wrap" id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- ─── HEADER ──────────────────────────────────────────── -->
+    <header id="header">
+      <div class="container header-inner">
+        <a href="#" class="logo">Aduralere<span>.</span>Esan</a>
+        <nav>
+          <a href="#featured">Featured Works</a>
+          <a href="#work">All Books</a>
+          <a href="#case-studies">Writing Journey</a>
+          <a href="#experience">Publications</a>
+          <a href="#about">About Me</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" onclick="toggleSearch()" aria-label="Search">
+            <img
+              src="https://img.icons8.com/ios/50/search--v1.png"
+              alt="search"
+            />
+          </button>
+          <button
+            class="icon-btn"
+            onclick="toggleTheme()"
+            id="theme-btn"
+            aria-label="Toggle theme"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/sun--v1.png"
+              alt="theme"
+              id="theme-icon"
+            />
+          </button>
+          <a href="#" class="cv-btn" download>
+            <img
+              src="https://img.icons8.com/ios/50/download--v1.png"
+              alt="download"
+              style="filter: none"
+            />
+            Download Bio
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ─── HERO ────────────────────────────────────────────── -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left fade-in">
+            <div class="hero-eyebrow">
+              <div class="dot"></div>
+              <span>Storytelling & Creative Writing</span>
+            </div>
+            <h1 class="hero-name">Aduralere Esan</h1>
+            <p class="hero-title mono">
+              Nigerian Novelist, Short Story Writer & Non-Fiction Author
+            </p>
+            <div class="hero-niche">
+              <span class="niche-item">Lagos Narratives</span>
+              <span class="niche-sep">·</span>
+              <span class="niche-item">African Literary Fiction</span>
+              <span class="niche-sep">·</span>
+              <span class="niche-item">Cultural Essays</span>
+            </div>
+            <p class="hero-value">
+              I tell stories rooted in the Nigerian experience,tales of
+              ambition, family, identity, and resilience in contemporary Lagos
+              and beyond. My work captures the vibrancy, complexity, and
+              humanity of African life.
+            </p>
+            <div class="hero-ctas">
+              <a href="#work" class="btn-primary">
+                <img
+                  src="https://img.icons8.com/ios/50/document--v1.png"
+                  alt=""
+                  style="width: 16px; height: 16px; filter: brightness(100)"
+                />
+                Browse Publications
+              </a>
+              <a href="#contact" class="btn-secondary">
+                <img
+                  src="https://img.icons8.com/ios/50/new-post.png"
+                  alt=""
+                  style="width: 16px; height: 16px; filter: var(--icon-filter)"
+                />
+                Reach Out
+              </a>
+            </div>
+          </div>
+          <div class="hero-right fade-in" style="transition-delay: 0.15s">
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-num">8<span>+</span></div>
+                <div class="stat-label">Published Works</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">50<span>+</span></div>
+                <div class="stat-label">Stories & Essays</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">3<span>+</span></div>
+                <div class="stat-label">Literary Awards</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">12<span>+</span></div>
+                <div class="stat-label">Years Writing</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FEATURED WORK ────────────────────────────────────── -->
+    <section id="featured">
+      <div class="container">
+        <div class="featured-header fade-in">
+          <div>
+            <p class="section-label">Featured Works</p>
+            <h2 class="section-title">Latest Novels & Stories</h2>
+          </div>
+          <a href="#work" class="btn-secondary">
+            View All
+            <img
+              src="https://img.icons8.com/ios/50/forward--v1.png"
+              alt=""
+              style="width: 14px; height: 14px; filter: var(--icon-filter)"
+            />
+          </a>
+        </div>
+        <div class="featured-grid">
+          <div class="featured-card fade-in" style="transition-delay: 0.1s">
+            <div class="card-num">01 — FEATURED</div>
+            <div class="card-title">The Lagos Chronicles</div>
+            <div class="card-desc">
+              A sweeping debut novel spanning three decades in Lagos, following
+              the interconnected lives of a merchant family navigating love,
+              ambition, and survival during Nigeria's most transformative years.
+            </div>
+            <div class="card-tools">
+              <span class="tag">Literary Fiction</span>
+              <span class="tag">Debut Novel</span>
+              <span class="tag">Nigeria Prize Longlist</span>
+            </div>
+            <div class="card-footer">
+              <span class="card-type">Novel</span>
+              <a
+                href="#Story"
+                class="card-link"
+                onclick="openModal('the-last-train')"
+              >
+                Learn More
+                <img
+                  src="https://img.icons8.com/ios/50/forward--v1.png"
+                  alt="arrow"
+                  style="filter: var(--icon-filter2)"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="featured-card fade-in" style="transition-delay: 0.2s">
+            <div class="card-num">02 — FEATURED</div>
+            <div class="card-title">
+              Streets of Yaba: Stories of Ordinary Lives
+            </div>
+            <div class="card-desc">
+              Eight interconnected short stories set in Lagos neighborhoods,
+              revealing the hidden depths and surprising resilience of
+              characters navigating urban life, family secrets, and unexpected
+              grace.
+            </div>
+            <div class="card-tools">
+              <span class="tag">Short Story Collection</span>
+              <span class="tag">Lagos Setting</span>
+              <span class="tag">Interconnected</span>
+            </div>
+            <div class="card-footer">
+              <span class="card-type">Short Story Collection</span>
+              <a
+                href="#Story"
+                class="card-link"
+                onclick="openModal('stories-margins')"
+              >
+                Learn More
+                <img
+                  src="https://img.icons8.com/ios/50/forward--v1.png"
+                  alt="arrow"
+                  style="filter: var(--icon-filter2)"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="featured-card fade-in" style="transition-delay: 0.3s">
+            <div class="card-num">03 — FEATURED</div>
+            <div class="card-title">
+              Voices from Home: Essays on Nigerian Identity
+            </div>
+            <div class="card-desc">
+              A collection of personal essays exploring what it means to be
+              Nigerian,balancing tradition and modernity, home and diaspora,
+              while celebrating the resilience and creativity of African writers
+              and thinkers.
+            </div>
+            <div class="card-tools">
+              <span class="tag">Essay Collection</span>
+              <span class="tag">Non-Fiction</span>
+              <span class="tag">Cultural Commentary</span>
+            </div>
+            <div class="card-footer">
+              <span class="card-type">Essay Collection</span>
+              <a
+                href="#Story"
+                class="card-link"
+                onclick="openModal('between-lines')"
+              >
+                Learn More
+                <img
+                  src="https://img.icons8.com/ios/50/forward--v1.png"
+                  alt="arrow"
+                  style="filter: var(--icon-filter2)"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ALL WORK ─────────────────────────────────────────── -->
+    <section id="work">
+      <div class="container">
+        <div class="work-header fade-in">
+          <p class="section-label">Publications</p>
+          <h2 class="section-title">Complete Works</h2>
+          <p class="section-sub">
+            Browse by genre and publication type to discover my full body of
+            work.
+          </p>
+          <div class="filter-bar">
+            <img
+              src="https://img.icons8.com/ios/50/filter--v1.png"
+              alt="filter"
+              style="
+                width: 16px;
+                height: 16px;
+                filter: var(--icon-filter);
+                opacity: 0.5;
+              "
+            />
+            <button class="filter-btn active" data-filter="all">All</button>
+            <div class="filter-sep"></div>
+            <button class="filter-btn" data-filter="novel">Novels</button>
+            <button class="filter-btn" data-filter="short-story">
+              Short Stories
+            </button>
+            <button class="filter-btn" data-filter="essay">Essays</button>
+            <button class="filter-btn" data-filter="anthology">
+              Anthology
+            </button>
+          </div>
+        </div>
+        <div class="work-grid" id="work-grid">
+          <div
+            class="work-item fade-in"
+            data-category="novel"
+            onclick="openModal('the-last-train')"
+          >
+            <div class="work-icon">
+              <img src="https://img.icons8.com/ios/50/book.png" alt="novel" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span class="tag accent">Novel</span></div>
+              <div class="work-title">The Lagos Chronicles</div>
+              <div class="work-desc">
+                A sweeping multigenerational saga exploring merchant families,
+                political upheaval, and personal dreams across three decades in
+                Lagos.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Literary Fiction</span
+                ><span class="tag">Lagos Setting</span
+                ><span class="tag">Epic Narrative</span>
+              </div>
+              <div class="work-updated">
+                Published: March 2025 • Cassava Press
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="work-item fade-in"
+            data-category="short-story"
+            onclick="openModal('stories-margins')"
+          >
+            <div class="work-icon">
+              <img
+                src="https://img.icons8.com/ios/50/book.png"
+                alt="short stories"
+              />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag accent">Short Story Collection</span>
+              </div>
+              <div class="work-title">
+                Streets of Yaba: Stories of Ordinary Lives
+              </div>
+              <div class="work-desc">
+                Eight interconnected tales from Lagos neighborhoods,Yaba, Ikoyi,
+                Mushin,each revealing the depth and complexity of everyday
+                Nigerian life.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Interconnected</span
+                ><span class="tag">Literary</span
+                ><span class="tag">Urban Realism</span>
+              </div>
+              <div class="work-updated">
+                Published: November 2024 • Masobe Press
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="work-item fade-in"
+            data-category="essay"
+            onclick="openModal('between-lines')"
+          >
+            <div class="work-icon">
+              <img src="https://img.icons8.com/ios/50/edit.png" alt="essays" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag accent">Essay Collection</span>
+              </div>
+              <div class="work-title">
+                Voices from Home: Essays on Nigerian Identity
+              </div>
+              <div class="work-desc">
+                Personal essays exploring the Nigerian experience tradition
+                versus modernity, diaspora and belonging, and African literary
+                voices.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Non-Fiction</span
+                ><span class="tag">Cultural Essays</span
+                ><span class="tag">African Identity</span>
+              </div>
+              <div class="work-updated">
+                Published: August 2024 • Kachifo Limited
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="work-item fade-in"
+            data-category="short-story"
+            onclick="openModal('whispers-silence')"
+          >
+            <div class="work-icon">
+              <img src="https://img.icons8.com/ios/50/book.png" alt="story" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag accent">Short Story</span>
+              </div>
+              <div class="work-title">Echoes in the Market</div>
+              <div class="work-desc">
+                A poignant story set in Lekki market, following a widow's quiet
+                resistance and unexpected redemption among vendors and
+                neighbors.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Literary</span
+                ><span class="tag">Psychological</span
+                ><span class="tag">Lagos Narrative</span>
+              </div>
+              <div class="work-updated">
+                Published: June 2024 • Naija Stories Quarterly
+              </div>
+            </div>
+          </div>
+
+          <div class="work-item fade-in" data-category="essay">
+            <div class="work-icon">
+              <img src="https://img.icons8.com/ios/50/edit.png" alt="essay" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span class="tag accent">Essay</span></div>
+              <div class="work-title">
+                Writing as Resistance: Nigerian Voices Today
+              </div>
+              <div class="work-desc">
+                An essay examining the role of Nigerian writers in storytelling,
+                cultural preservation, and resistance against homogenizing
+                narratives.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Non-Fiction</span
+                ><span class="tag">Literary Criticism</span
+                ><span class="tag">Cultural Commentary</span>
+              </div>
+              <div class="work-updated">
+                Published: April 2024 • African Writer Magazine
+              </div>
+            </div>
+          </div>
+
+          <div class="work-item fade-in" data-category="anthology">
+            <div class="work-icon">
+              <img
+                src="https://img.icons8.com/ios/50/books.png"
+                alt="anthology"
+              />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag accent">Anthology</span>
+              </div>
+              <div class="work-title">
+                New Voices from Nigeria: Contemporary Writers
+              </div>
+              <div class="work-desc">
+                A curated anthology of emerging Nigerian writers. My story "The
+                Inheritance" appears alongside 15 other powerful voices
+                reshaping African literature.
+              </div>
+              <div class="work-tags">
+                <span class="tag">Anthology</span
+                ><span class="tag">Award-Shortlisted</span
+                ><span class="tag">Nigerian Writers</span>
+              </div>
+              <div class="work-updated">
+                Published: February 2024 • Aké Arts & Book Festival
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CASE STUDIES ─────────────────────────────────────── -->
+    <section id="case-studies">
+      <div class="container" id="Story">
+        <div class="fade-in">
+          <p class="section-label">Creative Journey</p>
+          <h2 class="section-title">Writing Stories</h2>
+          <p class="section-sub">
+            Behind every story lies a unique creative process. Here&apos;s how I
+            develop characters, themes, and the narratives that resonate.
+          </p>
+        </div>
+        <div class="cs-list">
+          <div class="cs-card fade-in">
+            <div class="cs-header" id="story1" onclick="toggleCS(this)">
+              <div class="cs-header-left">
+                <div class="cs-num">WRITING JOURNEY 01</div>
+                <div class="cs-title">
+                  Capturing Lagos: Creating "The Lagos Chronicles"
+                </div>
+                <div class="cs-subtitle">
+                  Literary Novel · 2023-2025 · Published by Cassava Press
+                </div>
+              </div>
+              <div class="cs-toggle">
+                <img
+                  src="https://img.icons8.com/ios/50/expand-arrow--v1.png"
+                  alt="expand"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+            </div>
+            <div class="cs-body">
+              <div class="cs-grid">
+                <div class="cs-step">
+                  <div class="cs-step-label">Inspiration</div>
+                  <div class="cs-step-text">
+                    The novel was inspired by stories of Lagos merchant
+                    families,their resilience, ambition, and quiet defiance
+                    across decades of political and social change. I wanted to
+                    honor the complexity of Nigeria's urban experience.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Process</div>
+                  <div class="cs-step-text">
+                    Conducted extensive interviews with business owners and
+                    traders in Lagos. Researched Nigerian history from the 1980s
+                    onward. Wrote 10 drafts over two years, working closely with
+                    editors at Cassava Press to deepen character authenticity.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Key Themes</div>
+                  <div class="cs-step-text">
+                    Economic ambition, family legacy, political rupture, and the
+                    resilience of ordinary Nigerians. The novel weaves three
+                    timelines spanning political regimes, economic booms, and
+                    personal triumphs.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Reception</div>
+                  <div class="cs-step-text">
+                    Longlisted for Nigeria Prize for Literature. Praised for its
+                    authentic Lagos setting and complex characters. Featured in
+                    African literary journals and selected for university
+                    curricula across Nigeria.
+                  </div>
+                </div>
+              </div>
+              <div class="cs-result">
+                <span class="cs-result-badge">Achievement</span>
+                <span class="cs-result-text"
+                  >Nigeria Prize for Literature Longlist · 15,000+ copies sold ·
+                  Adopted in 8 Nigerian universities · Recognized by Aké Arts
+                  Festival</span
+                >
+              </div>
+            </div>
+
+            <div class="cs-body">
+              <div class="cs-grid">
+                <div class="cs-step">
+                  <div class="cs-step-label">Inspiration</div>
+                  <div class="cs-step-text">
+                    The novel draws from conversations with my grandmother about
+                    family estrangement and cultural identity. I wanted to
+                    explore how silence can both protect and destroy
+                    relationships across generations.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Process</div>
+                  <div class="cs-step-text">
+                    Wrote 8 drafts over 18 months, working with a developmental
+                    editor to deepen character motivations. Researched
+                    Korean-American history and immigration experiences. Read
+                    extensively in the literary canon for craft inspiration.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Key Themes</div>
+                  <div class="cs-step-text">
+                    Identity, belonging, intergenerational trauma, forgiveness,
+                    and the power of language to bridge or divide. The novel
+                    weaves three timelines across 40 years of one family&apos;s
+                    history.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Reception</div>
+                  <div class="cs-step-text">
+                    Named a finalist for the National Book Award. Praised by
+                    critics for its lyrical prose and emotional depth. Gained
+                    international recognition with translations in 5 languages.
+                  </div>
+                </div>
+              </div>
+              <div class="cs-result">
+                <span class="cs-result-badge">Achievement</span>
+                <span class="cs-result-text"
+                  >National Book Award Finalist · 40,000+ copies sold ·
+                  Translated to 5 languages · Adopted in 12 university
+                  literature programs</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-card fade-in" style="transition-delay: 0.1s">
+            <div class="cs-header" id="story2" onclick="toggleCS(this)">
+              <div class="cs-header-left">
+                <div class="cs-num">WRITING JOURNEY 02</div>
+                <div class="cs-title">
+                  Lagos Streets & Souls: Crafting "Streets of Yaba"
+                </div>
+                <div class="cs-subtitle">
+                  Short Story Collection · 2022-2024 · Published by Masobe Press
+                </div>
+              </div>
+              <div class="cs-toggle">
+                <img
+                  src="https://img.icons8.com/ios/50/expand-arrow--v1.png"
+                  alt="expand"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+            </div>
+            <div class="cs-body">
+              <div class="cs-grid">
+                <div class="cs-step">
+                  <div class="cs-step-label">Concept</div>
+                  <div class="cs-step-text">
+                    Eight interconnected stories set across Lagos
+                    neighborhoods:Yaba, Ikoyi, Mushin, Ojota. Each explores
+                    overlooked lives with dignity, revealing the hidden
+                    complexity of urban Lagos residents.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Approach</div>
+                  <div class="cs-step-text">
+                    Spent two years in Lagos conducting interviews with street
+                    vendors, healthcare workers, students, and traders. Walked
+                    neighborhoods obsessively, documenting voices and stories.
+                    Revised extensively for authenticity.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Writing Focus</div>
+                  <div class="cs-step-text">
+                    Close third-person narration grounded in Lagos reality. Each
+                    story stands alone but characters subtly reappear, creating
+                    an interconnected tapestry. Themes: economic struggle,
+                    family bonds, unexpected transformation.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Reception</div>
+                  <div class="cs-step-text">
+                    Selected for the Lagos Book & Art Festival. Shortlisted for
+                    African Literature Association Award. Praised for authentic
+                    Lagos voice and complex, fully realized characters.
+                  </div>
+                </div>
+              </div>
+              <div class="cs-result">
+                <span class="cs-result-badge">Achievement</span>
+                <span class="cs-result-text"
+                  >Lagos Book & Art Festival Selection · ALA Award Shortlist ·
+                  8,000+ copies sold · Featured in African literary
+                  journals</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-card fade-in" style="transition-delay: 0.2s">
+            <div class="cs-header" id="story3" onclick="toggleCS(this)">
+              <div class="cs-header-left">
+                <div class="cs-num">WRITING JOURNEY 03</div>
+                <div class="cs-title">
+                  Essays on Home: "Voices from Home: Essays on Nigerian
+                  Identity"
+                </div>
+                <div class="cs-subtitle">
+                  Essay Collection · 2021-2024 · Published by Kachifo Limited
+                </div>
+              </div>
+              <div class="cs-toggle">
+                <img
+                  src="https://img.icons8.com/ios/50/expand-arrow--v1.png"
+                  alt="expand"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+            </div>
+            <div class="cs-body">
+              <div class="cs-grid">
+                <div class="cs-step">
+                  <div class="cs-step-label">Concept</div>
+                  <div class="cs-step-text">
+                    A collection of personal essays examining what it means to
+                    be Nigerian,navigating tradition and modernity, celebrating
+                    African literary voices, and exploring the diaspora
+                    experience through a Nigerian lens.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Approach</div>
+                  <div class="cs-step-text">
+                    Combined memoir, literary criticism, and cultural analysis.
+                    Engaged deeply with Nigerian literature and philosophy.
+                    Wrote about my own family history while contextualizing
+                    larger conversations about African identity.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Themes</div>
+                  <div class="cs-step-text">
+                    Nigerian identity, belonging, the politics of representation
+                    in African literature, literary mentorship, cultural pride,
+                    and the power of storytelling in shaping how we understand
+                    ourselves and home.
+                  </div>
+                </div>
+                <div class="cs-step">
+                  <div class="cs-step-label">Response</div>
+                  <div class="cs-step-text">
+                    Widely reviewed in African Writer Magazine and literary
+                    journals. Adopted in Nigerian university curricula. Praised
+                    for vulnerability, intellectual depth, and authentic
+                    Nigerian voice.
+                  </div>
+                </div>
+              </div>
+              <div class="cs-result">
+                <span class="cs-result-badge">Recognition</span>
+                <span class="cs-result-text"
+                  >Adopted in 6 Nigerian universities · Featured in African
+                  Writer Magazine · Over 12,000 copies sold · Recognized by Aké
+                  Arts Festival</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ───────────────────────────────────────────── -->
+    <section id="skills">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label">Literary Strengths</p>
+          <h2 class="section-title">Writing Craft</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group fade-in">
+            <div class="skill-group-title">
+              <img
+                src="https://img.icons8.com/ios/50/edit.png"
+                alt="fiction"
+                style="filter: var(--icon-filter2)"
+              />
+              Fiction Craft
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <span class="skill-name">Character Development</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Narrative Structure</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Dialogue & Voice</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 94%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Thematic Depth</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Worldbuilding</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 88%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-group fade-in" style="transition-delay: 0.1s">
+            <div class="skill-group-title">
+              <img
+                src="https://img.icons8.com/ios/50/edit.png"
+                alt="non-fiction"
+                style="filter: var(--icon-filter2)"
+              />
+              Non-Fiction & Essay
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <span class="skill-name">Personal Essay</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 93%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Literary Criticism</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 87%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Memoir Writing</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 91%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Cultural Commentary</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 86%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-group fade-in" style="transition-delay: 0.2s">
+            <div class="skill-group-title">
+              <img
+                src="https://img.icons8.com/ios/50/library.png"
+                alt="literary"
+                style="filter: var(--icon-filter2)"
+              />
+              Literary Knowledge
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <span class="skill-name">Narrative Technique</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 93%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Literary Traditions</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Genre Conventions</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Editing & Revision</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Sensitivity & Authenticity</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" style="width: 92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TOOLS ────────────────────────────────────────────── -->
+    <section id="tools">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label">Essential Tools</p>
+          <h2 class="section-title">Writing & Publishing</h2>
+          <p class="section-sub">
+            The tools I use for writing, research, revision, and bringing
+            stories to readers.
+          </p>
+        </div>
+        <div class="tools-grid">
+          <div class="tool-card fade-in" style="transition-delay: 0.05s">
+            <img
+              src="https://img.icons8.com/color/48/notion--v1.png"
+              alt="notion"
+            />
+            <div class="tool-name">Notion</div>
+            <div class="tool-use">Research & Notes</div>
+          </div>
+
+          <div class="tool-card fade-in" style="transition-delay: 0.15s">
+            <img
+              src="https://img.icons8.com/nolan/64/scrivener.png"
+              alt="scrivener"
+              style="width: 38px"
+            />
+            <div class="tool-name">Scrivener</div>
+            <div class="tool-use">Novel Writing</div>
+          </div>
+          <div class="tool-card fade-in" style="transition-delay: 0.2s">
+            <img
+              src="https://img.icons8.com/color/48/google-docs.png"
+              alt="gdocs"
+            />
+            <div class="tool-name">Google Docs</div>
+            <div class="tool-use">Collaboration & Feedback</div>
+          </div>
+          <div class="tool-card fade-in" style="transition-delay: 0.25s">
+            <img
+              src="https://img.icons8.com/dusk/64/zotero.png"
+              alt="zotero"
+              style="width: 38px"
+            />
+            <div class="tool-name">Zotero</div>
+            <div class="tool-use">Research Library</div>
+          </div>
+          <div class="tool-card fade-in" style="transition-delay: 0.3s">
+            <img
+              src="https://img.icons8.com/bubbles/100/evernote.png"
+              alt="evernote"
+              style="width: 38px; height: 38px"
+            />
+            <div class="tool-name">Evernote</div>
+            <div class="tool-use">Daily Notes & Ideas</div>
+          </div>
+          <div class="tool-card fade-in" style="transition-delay: 0.35s">
+            <img
+              src="https://img.icons8.com/color/48/slack-new.png"
+              alt="slack"
+            />
+            <div class="tool-name">Slack</div>
+            <div class="tool-use">Team Communication</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ───────────────────────────────────────── -->
+    <section id="experience">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label">Publications</p>
+          <h2 class="section-title">Published Works</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date mono">2025</div>
+            <div class="timeline-role">The Lagos Chronicles</div>
+            <div class="timeline-company">Cassava Press</div>
+            <div class="timeline-contributions">
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Debut novel capturing three decades of Lagos merchant family
+                life<span class="impact-tag">Nigeria Prize Longlist</span>
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                15,000+ copies sold across Nigeria and internationally
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Adopted in 8 Nigerian universities; featured in Aké Arts
+                Festival
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Featured in African Writer Magazine and major literary
+                publications
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item fade-in" style="transition-delay: 0.1s">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date mono">2024</div>
+            <div class="timeline-role">
+              Streets of Yaba & Voices from Home Essays
+            </div>
+            <div class="timeline-company">Masobe Press & Kachifo Limited</div>
+            <div class="timeline-contributions">
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Short story collection: 8 interconnected tales from Lagos
+                neighborhoods
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Essay collection: Meditations on Nigerian identity and African
+                literature<span class="impact-tag"
+                  >Lagos Book & Art Festival</span
+                >
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Essays featured in African Writer Magazine and literary journals
+                across Africa
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item fade-in" style="transition-delay: 0.2s">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date mono">2023 — 2024</div>
+            <div class="timeline-role">Anthology & Magazine Publications</div>
+            <div class="timeline-company">
+              Aké Festival, Naija Stories Quarterly, African Writer Magazine
+            </div>
+            <div class="timeline-contributions">
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Featured in "New Voices from Nigeria: Contemporary Writers"
+                Anthology<span class="impact-tag">ALA Award Shortlist</span>
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Short story "Echoes in the Market" published in Naija Stories
+                Quarterly
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Essays on Nigerian writing published in African Writer Magazine
+              </div>
+              <div class="tc-item">
+                <div class="tc-bullet"></div>
+                Recognized across African literary journals and publications
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─────────────────────────────────────── -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label">Reader Response</p>
+          <h2 class="section-title">What Readers Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testi-card fade-in">
+            <div class="testi-stars">
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+            </div>
+            <p class="testi-quote">
+              "The Lagos Chronicles captures the soul of Nigeria with
+              authenticity and grace. Aduralere&apos;s prose is lyrical, her
+              characters utterly alive. This is essential reading for anyone who
+              wants to understand contemporary Lagos."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">CD</div>
+              <div>
+                <div class="testi-name">Chioma Okafor</div>
+                <div class="testi-role">
+                  Literary Critic, African Writer Magazine
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card fade-in" style="transition-delay: 0.1s">
+            <div class="testi-stars">
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+            </div>
+            <p class="testi-quote">
+              "Streets of Yaba reveals the extraordinary humanity of everyday
+              Nigerians. Aduralere&apos;s stories are intimate, unforgettable,
+              and deeply moving. She has a rare gift for capturing the voice and
+              spirit of Lagos."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: #16a34a">OA</div>
+              <div>
+                <div class="testi-name">Ọlájídé Ajọ́bálé</div>
+                <div class="testi-role">Author, Nigeria Prize Finalist</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card fade-in" style="transition-delay: 0.2s">
+            <div class="testi-stars">
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+              <img
+                src="https://img.icons8.com/ios-filled/50/FFD700/star--v1.png"
+                alt="star"
+              />
+            </div>
+            <p class="testi-quote">
+              "Voices from Home is a must-read for anyone passionate about
+              Nigerian literature and identity. Aduralere writes with
+              vulnerability, intellectual rigor, and profound love for her
+              people. Transformative."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: #7c3aed">ET</div>
+              <div>
+                <div class="testi-name">Enitan Tafari</div>
+                <div class="testi-role">Director, Aké Arts & Book Festival</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─────────────────────────────────────────────── -->
+    <section id="about">
+      <div class="container">
+        <div class="fade-in">
+          <p class="section-label">Who I Am</p>
+          <h2 class="section-title">About</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text fade-in">
+            <p>
+              I'm a Nigerian novelist and non-fiction writer with
+              <strong>12+ years of experience</strong> exploring what it means
+              to be African in the contemporary world. My work spans literary
+              fiction, short stories, essays, and cultural criticism,all rooted
+              in the Nigerian experience.
+            </p>
+            <p>
+              I'm drawn to stories that celebrate ordinary Nigerians, examine
+              our complex relationship with tradition and modernity, and reveal
+              the resilience within our communities. My characters are shaped by
+              deep research, interviews, and lived experience across Lagos and
+              beyond.
+            </p>
+            <p>
+              My goal is simple:
+              <strong
+                >to tell authentically Nigerian stories that resonate
+                globally</strong
+              >stories that challenge stereotypes, build empathy, and remind
+              readers of our shared humanity. I believe African literature has
+              transformative power.
+            </p>
+          </div>
+          <div class="about-highlights fade-in" style="transition-delay: 0.15s">
+            <div class="about-hl">
+              <div class="hl-icon">
+                <img
+                  src="https://img.icons8.com/ios/50/book.png"
+                  alt="fiction"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+              <div>
+                <div class="hl-title">Lagos Narratives & Nigerian Fiction</div>
+                <div class="hl-desc">
+                  Contemporary stories rooted in Nigeria,exploring Lagos,
+                  family, ambition, and resilience with lyrical prose and
+                  emotional authenticity.
+                </div>
+              </div>
+            </div>
+            <div class="about-hl">
+              <div class="hl-icon">
+                <img
+                  src="https://img.icons8.com/ios/50/edit.png"
+                  alt="essays"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+              <div>
+                <div class="hl-title">Cultural Essays & Identity Writing</div>
+                <div class="hl-desc">
+                  Reflective essays on Nigerian identity, African literature,
+                  diaspora experiences, and the power of storytelling in shaping
+                  culture.
+                </div>
+              </div>
+            </div>
+            <div class="about-hl">
+              <div class="hl-icon">
+                <img
+                  src="https://img.icons8.com/ios/50/library.png"
+                  alt="awards"
+                  style="filter: var(--icon-filter2)"
+                />
+              </div>
+              <div>
+                <div class="hl-title">Recognition & Literary Honors</div>
+                <div class="hl-desc">
+                  Nigeria Prize for Literature Longlist, Lagos Book & Art
+                  Festival Selection, African Literature Association Award
+                  Shortlist, featured in leading literary journals.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ──────────────────────────────────────────── -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-wrap fade-in">
+          <p class="section-label">Get in Touch</p>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-sub">
+            I'm open to interviews, speaking opportunities, collaborative
+            projects, and meaningful conversations about literature and writing.
+            I respond within 48 hours.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:aduralere@aduralere.com" class="contact-link">
+              <img
+                src="https://img.icons8.com/ios/50/new-post.png"
+                alt="email"
+                style="filter: var(--icon-filter)"
+              />
+              Aduralere@gmail.com
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="contact-link">
+              <img
+                src="https://img.icons8.com/ios/50/linkedin.png"
+                alt="linkedin"
+                style="filter: var(--icon-filter)"
+              />
+              LinkedIn
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="contact-link"
+            >
+              <img
+                src="https://img.icons8.com/ios/50/instagram-new.png"
+                alt="instagram"
+                style="filter: var(--icon-filter)"
+              />
+              Instagram
+            </a>
+            <a href="https://wa.link/ea049k" class="contact-link">
+              <img
+                src="https://img.icons8.com/ios/50/whatsapp.png"
+                alt="whatsapp"
+                style="filter: var(--icon-filter)"
+              />
+              Whatsapp
+            </a>
+          </div>
+          <div class="contact-cta">
+            <div class="contact-cta-title">Want to chat about books?</div>
+            <div class="contact-cta-sub">
+              I love discussing literature, writing craft, and storytelling.
+              Reach out anytime.
+            </div>
+            <a
+              href="mailto:aduralere@aduralere.com"
+              class="btn-primary"
+              style="margin: 0 auto"
+            >
+              <img
+                src="https://img.icons8.com/ios/50/new-post.png"
+                alt=""
+                style="width: 16px; height: 16px; filter: brightness(100)"
+              />
+              Send a Message
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ───────────────────────────────────────────── -->
+    <footer>
+      <div class="container footer-inner">
+        <span class="footer-copy">© 2026 Aduralere Esan Novelist & Writer</span>
+        <div class="footer-links">
+          <a href="#featured">Featured Works</a>
+          <a href="#case-studies">Writing Journey</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

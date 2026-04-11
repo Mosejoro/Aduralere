@@ -1259,6 +1259,32 @@ nav a:hover::after {
   width: 18px;
   height: 18px;
 }
+/* Links */
+.Linkedin:hover {
+  background-color: green;
+  color: white;
+}
+.SubStack:hover {
+  background-color: #ff5722;
+  color: white;
+}
+.Instagram:hover {
+  background-color: #e1306c;
+  color: white;
+}
+.Medium:hover {
+  background-color: white;
+  color: black;
+}
+.Whatsapp:hover {
+  background-color: #25d366;
+  color: white;
+}
+.Twitter:hover {
+  background-color: white;
+  color: black;
+}
+/* Links */
 .contact-cta {
   padding: 32px;
   background: var(--primary);

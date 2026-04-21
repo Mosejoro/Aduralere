@@ -1261,7 +1261,7 @@ nav a:hover::after {
 }
 /* Links */
 .Linkedin:hover {
-  background-color: green;
+  background-color: blue;
   color: white;
 }
 .SubStack:hover {
